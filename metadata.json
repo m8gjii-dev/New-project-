@@ -1,0 +1,7 @@
+{
+  "name": "Niko Smart Assistant",
+  "description": "An AI-powered account recovery and smart assistant platform featuring Niko, a voice and text capable AI agent.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
